@@ -360,15 +360,29 @@ window.SITE_DATA = {
     intro: { en: '', zh: '' },
     items: [
       {
+        date: { en: 'Nov. 2026', zh: '2026年11月' },
+        content: {
+          en: [
+            { text: '🎉Two Papers ' },
+            { text: '"SURE"', href: 'https://aaai.org/conference/aaai/aaai-27/' },
+            { text: ', and' },
+            { text: '"SMPFlow"', href: 'https://aaai.org/conference/aaai/aaai-27/' },
+            { text: ' have been accepted to' },
+            { text: ' AAAAI 2027', strong: true, href: 'https://aaai.org/conference/aaai/aaai-27/'},
+            { text: '.' }
+          ]
+        }
+      },
+      {
         date: { en: 'Aug. 2026', zh: '2026年8月' },
         content: {
           en: [
             { text: '🎉Three Papers ' },
-            { text: '"FreqDiff"', href: 'https://arxiv.org/abs/2608.20804' },
+            { text: '"FreqDiff"', href: 'https://aclanthology.org/2026.emnlp-main.2060.pdf' },
             { text: ', ' },
-            { text: '"ASTR"', href: 'https://arxiv.org/abs/xxxx.00002' },
+            { text: '"ASTR"', href: 'https://aclanthology.org/2026.findings-emnlp.1848.pdf' },
             { text: ', and ' },
-            { text: '"DyHist"', href: 'https://arxiv.org/abs/xxxx.00003' },
+            { text: '"DyHist"', href: 'https://aclanthology.org/2026.findings-emnlp.361.pdf' },
             { text: ' have been accepted to' },
             { text: ' EMNLP 2026 (CCF B, 1 main, 2 findings)', strong: true, href: 'https://2026.emnlp.org/'},
             { text: '.' },
