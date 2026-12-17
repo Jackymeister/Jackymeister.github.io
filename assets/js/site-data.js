@@ -360,6 +360,18 @@ window.SITE_DATA = {
     intro: { en: '', zh: '' },
     items: [
       {
+        date: { en: 'Dec. 2026', zh: '2026年12月' },
+        content: {
+          en: [
+            { text: '🎉One Paper ' },
+            { text: '"TVTS"', href: 'https://openreview.net/pdf?id=Vc0gD44udA' },
+            { text: ' has been accepted to' },
+            { text: ' ICLR 2027 (CCF A)', strong: true, href: 'https://iclr.cc/'},
+            { text: '.' }
+          ]
+        }
+      },
+      {
         date: { en: 'Nov. 2026', zh: '2026年11月' },
         content: {
           en: [
