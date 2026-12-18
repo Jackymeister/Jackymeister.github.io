@@ -380,7 +380,7 @@ window.SITE_DATA = {
             { text: ', and ' },
             { text: '"SMPFlow"', href: 'https://aaai.org/conference/aaai/aaai-27/' },
             { text: ' have been accepted to' },
-            { text: ' AAAAI 2027 (CCF A)', strong: true, href: 'https://aaai.org/conference/aaai/aaai-27/'},
+            { text: ' AAAI 2027 (CCF A)', strong: true, href: 'https://aaai.org/conference/aaai/aaai-27/'},
             { text: '.' }
           ]
         }
